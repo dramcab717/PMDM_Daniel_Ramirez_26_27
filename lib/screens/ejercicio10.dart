@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:pmdm_daniel_ramirez/screens/screens.dart';
 
 class Ejercicio10 extends StatefulWidget {
   const Ejercicio10({super.key});
@@ -8,7 +9,7 @@ class Ejercicio10 extends StatefulWidget {
 }
 
 class _Ejercicio10State extends State<Ejercicio10> {
-  int _contador = 0; // Variable que guarda el número
+  int _contador = 0;
 
   void _incrementar() {
     setState(() {
@@ -34,6 +35,7 @@ class _Ejercicio10State extends State<Ejercicio10> {
       appBar: AppBar(
         title: const Text("10. Contador Mejorado"),
       ),
+      drawer: const MenuLateral(),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
@@ -49,12 +51,11 @@ class _Ejercicio10State extends State<Ejercicio10> {
           ],
         ),
       ),
-      // Para poner varios botones, los agrupo en una fila repartiendo el espacio
       floatingActionButton: Row(
         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
         children: [
           FloatingActionButton(
-            heroTag: "btnRestar", 
+            heroTag: "btnRestar",
             onPressed: _decrementar,
             child: const Icon(Icons.remove),
           ),
@@ -65,7 +66,7 @@ class _Ejercicio10State extends State<Ejercicio10> {
           ),
           FloatingActionButton(
             heroTag: "btnSumar",
-            onPressed: _incrementar, // Llama al método de sumar
+            onPressed: _incrementar,
             child: const Icon(Icons.add),
           ),
         ],

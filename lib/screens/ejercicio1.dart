@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart'; 
+import 'package:pmdm_daniel_ramirez/screens/screens.dart';
 
 class Ejercicio1 extends StatelessWidget {
   const Ejercicio1({super.key});
@@ -10,6 +11,7 @@ class Ejercicio1 extends StatelessWidget {
       appBar: AppBar(
         title: const Text("1. Mi Nombre y Repositorio"),
       ),
+      drawer: const MenuLateral(),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,

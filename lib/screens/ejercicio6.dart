@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:auto_size_text/auto_size_text.dart'; 
+import 'package:pmdm_daniel_ramirez/screens/screens.dart';
 
 class Ejercicio6 extends StatelessWidget {
   const Ejercicio6({super.key});
@@ -11,6 +12,7 @@ class Ejercicio6 extends StatelessWidget {
       appBar: AppBar(
         title: const Text("6. Textos y Fuentes"),
       ),
+      drawer: const MenuLateral(),
       // Uso SingleChildScrollView para evitar el error de las rayas amarillas y negras.
       body: SingleChildScrollView( 
         child: Column(

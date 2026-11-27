@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:pmdm_daniel_ramirez/screens/screens.dart';
 
 class Ejercicio4 extends StatelessWidget {
   const Ejercicio4({super.key});
@@ -9,6 +10,7 @@ class Ejercicio4 extends StatelessWidget {
       appBar: AppBar(
         title: const Text("4. Cinco Iconos"),
       ),
+      drawer: const MenuLateral(),
       body: Center(
         // Uso Row para disponer la lista de Widgets en forma de filas (horizontal)
         child: Row(

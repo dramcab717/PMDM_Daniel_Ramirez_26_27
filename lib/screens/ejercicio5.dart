@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:pmdm_daniel_ramirez/screens/screens.dart';
 
 class Ejercicio5 extends StatelessWidget {
   const Ejercicio5({super.key});
@@ -9,6 +10,7 @@ class Ejercicio5 extends StatelessWidget {
       appBar: AppBar(
         title: const Text("5. Cinco Imágenes"),
       ),
+      drawer: const MenuLateral(),
       body: Center(
         // Uso Column para disponer la lista de imágenes en vertical
         child: Column(

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:pmdm_daniel_ramirez/screens/screens.dart';
 
 class Ejercicio3 extends StatelessWidget {
   const Ejercicio3({super.key});
@@ -9,8 +10,9 @@ class Ejercicio3 extends StatelessWidget {
       appBar: AppBar(
         title: const Text("3. Tres Fotos"),
       ),
+      drawer: const MenuLateral(),
       body: Center(
-        // Usamos Column para poner los elementos en forma de columnas
+        // Uso Column para poner los elementos en forma de columnas
         child: Column(
           // spaceEvenly reparte el espacio para que no salgan pegadas
           mainAxisAlignment: MainAxisAlignment.spaceEvenly, 

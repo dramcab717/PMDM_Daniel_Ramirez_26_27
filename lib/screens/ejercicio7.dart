@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:pmdm_daniel_ramirez/screens/screens.dart';
 
 class Ejercicio7 extends StatelessWidget {
   const Ejercicio7({super.key});
@@ -9,6 +10,7 @@ class Ejercicio7 extends StatelessWidget {
       appBar: AppBar(
         title: const Text("7. Imágenes Locales y Web"),
       ),
+      drawer: const MenuLateral(),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.spaceEvenly,

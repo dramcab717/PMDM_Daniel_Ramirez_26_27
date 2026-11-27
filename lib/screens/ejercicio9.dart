@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:pmdm_daniel_ramirez/screens/screens.dart';
 
 class Ejercicio9 extends StatelessWidget {
   const Ejercicio9({super.key});
@@ -9,6 +10,7 @@ class Ejercicio9 extends StatelessWidget {
       appBar: AppBar(
         title: const Text("9. Reto"),
       ),
+      drawer: const MenuLateral(),
       // Usamos Align para pegarlo arriba del todo como si fuera una cabecera 
       body: Align(
         alignment: Alignment.topCenter,

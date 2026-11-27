@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:pmdm_daniel_ramirez/screens/screens.dart';
 
 class Ejercicio8 extends StatelessWidget {
   const Ejercicio8({super.key});
@@ -14,6 +15,7 @@ class Ejercicio8 extends StatelessWidget {
       appBar: AppBar(
         title: const Text("8. Diseño Responsive "),
       ),
+      drawer: const MenuLateral(),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.spaceEvenly, 
